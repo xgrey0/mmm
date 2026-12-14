@@ -1,0 +1,8 @@
+Project Name: Mwalida Hub
+Tagline: Your Generator. Your Schedule. Your Bill.
+
+Short Description:
+Mwalida Hub is an interactive HTML5, CSS3, and Vanilla JavaScript web application designed for private electricity generator (Mwalida) operators and household customers in Kurdistan, Iraq. It features a modern Bento-grid SaaS dashboard in light and dark modes, Simple vs. Advanced interface toggle, a 2-step role-based login portal with demo auto-fill, dual IQD/USD currency display with a customizable exchange rate, three selectable ampere pricing models with transparent formula breakdowns, simulated Kurdistan online payments (FastPay, FIB, Card) with digital receipts, pure SVG charts and cycle timer, English / Kurdish Sorani / Arabic RTL support, and localStorage persistence.
+
+Hosted Website URL: [INSERT_PUBLIC_HOSTED_URL_HERE]
+(Note: Built as a zero-dependency frontend project. Open index.html directly in any browser or deploy the extracted files to GitHub Pages, Netlify, or Vercel and replace the placeholder above with your live URL.)

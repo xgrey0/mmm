@@ -1,0 +1,8 @@
+{
+  "name": "Mwalida Hub App",
+  "description": "Your Generator. Your Schedule. Your Bill. Interactive private electricity generator and household billing management application for Kurdistan, Iraq.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
